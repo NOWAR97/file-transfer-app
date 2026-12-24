@@ -33,4 +33,4 @@ Java, JavaFX, TCP Sockets, Maven, NetBeans
 4. Choose a file and press **Send**
  
 ## Screenshots
-![App screenshot](screenshot.p
+![App screenshot](screenshot.p)
