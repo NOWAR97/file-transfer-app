@@ -18,3 +18,19 @@ with a JavaFX desktop GUI and a console client.
 4. Server saves the file and replies `DONE`
 
 ## Project structure
+src/main/java/
+├── server/   FileServer, ClientHandler
+├── client/   FileClient, ConsoleProgress
+├── shared/   exceptions and ProgressListener
+└── com/nawar/filetransfer/   JavaFX app (App, GuiProgress, SendTask)
+## Tech
+Java, JavaFX, TCP Sockets, Maven, NetBeans
+ 
+## How to run
+1. Open the project in NetBeans
+2. Run `server/FileServer.java` (listens on port 5000)
+3. Run `com/nawar/filetransfer/App.java` to open the GUI
+4. Choose a file and press **Send**
+ 
+## Screenshots
+![App screenshot](screenshot.p
