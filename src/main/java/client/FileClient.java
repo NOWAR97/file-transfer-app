@@ -46,7 +46,7 @@ public class FileClient {
             }
 
             // 4) Return the server's final answer (DONE)
-                       // 4) Wait for DONE
+                  
             String result = in.readUTF();
             if (!result.equals("DONE")) {
                 throw new TransferFailedException("Server error: " + result);
