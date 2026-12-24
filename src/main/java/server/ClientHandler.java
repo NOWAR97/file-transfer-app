@@ -38,7 +38,7 @@ public class ClientHandler implements Runnable {
             try {
                 String header = in.readUTF();
                 String[] parts = checkHeader(header, maxFileSize);
-                String fileName = parts[1];
+                String fileName =  new File(parts[1]).getname();
                 long fileSize = Long.parseLong(parts[2]);
 
                 System.out.println("Receiving: " + fileName + " (" + fileSize + " bytes)");
